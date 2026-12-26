@@ -1,0 +1,16 @@
+.build/
+.chart-data-*/
+.ruff_cache/
+__pycache__/
+.deps/
+.venv/
+reruns/
+scratch/
+upstream/
+results/
+local-profile.json
+.v2deps/
+node_modules/
+*.pyc
+.env
+.env.*

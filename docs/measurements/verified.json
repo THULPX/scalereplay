@@ -1,0 +1,17 @@
+{
+  "old": 1,
+  "new": 8,
+  "counts": {
+    "estimate": 16177,
+    "table": 32
+  },
+  "types": 125,
+  "coupled_io": 5380,
+  "network_io": 520,
+  "server_requests": 2600,
+  "matched": 1040,
+  "startup_requests": 5200,
+  "combined_requests": 31200,
+  "combined_restores": 240,
+  "validated_timelines": 40
+}
